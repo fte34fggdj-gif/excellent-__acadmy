@@ -1,0 +1,17 @@
+# Images Folder
+
+This folder contains placeholder images for the school website.
+
+The website is designed to work with or without actual images - if images are not found, it will display styled placeholder elements with icons instead.
+
+Recommended image files:
+- classroom.jpg (for classroom/learning environment)
+- playground.jpg (for sports/playground facilities)  
+- activities.jpg (for creative activities/arts)
+- teacher1.jpg through teacher8.jpg (for teacher profile photos)
+
+All images should be optimized for web use and approximately:
+- Classroom/facility images: 400x200px
+- Teacher photos: 300x200px
+
+The CSS includes fallback styling that displays attractive placeholder elements with Font Awesome icons when images are not available.
